@@ -1,0 +1,5 @@
+id	caption	augmented_caption	method	original_img	augmented_img	label	augmentation_category
+5	leaf	high-fidelity image of yellowed leaf	inpaint	./data/leaf/Augmented/5.jpg	./data/leaf/Augmented/Inpainting/yellowed leaf/05.jpg	test	yellowed leaf
+5	leaf	high-fidelity image of rotten leaf	inpaint	./data/leaf/Augmented/5.jpg	./data/leaf/Augmented/Inpainting/rotten leaf/05.jpg	test	rotten leaf
+5	leaf	high-fidelity image of fungus	inpaint	./data/leaf/Augmented/5.jpg	./data/leaf/Augmented/Inpainting/fungus/05.jpg	test	fungus
+5	leaf	high-fidelity image of dehydrated leaf	inpaint	./data/leaf/Augmented/5.jpg	./data/leaf/Augmented/Inpainting/dehydrated leaf/05.jpg	test	dehydrated leaf

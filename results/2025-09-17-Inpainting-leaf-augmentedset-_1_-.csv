@@ -1,0 +1,2 @@
+id	caption	augmented_caption	method	original_img	augmented_img	label	augmentation_category
+4	leaf	high-fidelity image of leaf with fungus	inpaint	./data/leaf/Augmented/4.jpg	./data/leaf/Augmented/Inpainting/leaf with fungus/04.jpg	train	leaf with fungus
